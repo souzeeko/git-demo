@@ -1,3 +1,5 @@
 hello
 new line
 feature change
+another change
+amend test
